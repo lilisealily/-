@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <title>成语填字游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 顶部信息栏 -->
+        <div class="header">
+            <h1>成语填字</h1>
+            <div class="level-info">第 <span id="currentLevel">1</span> 关</div>
+        </div>
+
+        <!-- 游戏区域 -->
+        <div class="game-board" id="gameBoard">
+            <!-- 格子将由JavaScript动态生成 -->
+        </div>
+
+        <!-- 候选字区域 -->
+        <div class="candidates">
+            <div class="candidates-title">请选择正确的字：</div>
+            <div class="candidates-list" id="candidatesList">
+                <!-- 候选字将由JavaScript动态生成 -->
+            </div>
+        </div>
+
+        <!-- 控制按钮 -->
+        <div class="controls">
+            <button class="btn btn-hint" id="hintBtn">💡 提示</button>
+            <button class="btn btn-reset" id="resetBtn">🔄 重置</button>
+            <button class="btn btn-next" id="nextBtn" style="display:none;">下一关 →</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html> 
